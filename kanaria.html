@@ -120,7 +120,7 @@ body.g3 button[data-act="seekerSubmit"]:not([disabled]),body.g4 button[data-fn="
     <button class="primary" data-fn="startMini">ミニ対戦を始める</button>
     <div class="netbox">
       <h3>オンラインで遊ぶ（離れた相手と）</h3>
-      <div id="dbRow"><label>データベースのURL（Firebase Realtime Database）</label><input id="dbUrl" placeholder="https://〇〇-default-rtdb.〇〇.firebasedatabase.app"></div>
+      <div id="dbRow"><label>データベースのURL（Firebase Realtime Database）</label><input id="dbUrl" value="https://kanaria-f77b7-default-rtdb.asia-southeast1.firebasedatabase.app" placeholder="https://〇〇-default-rtdb.〇〇.firebasedatabase.app"></div>
       <div class="row"><div><label>部屋を作る人の役</label><select id="netRole"><option value="seeker">探索者（魔法使いと弟子）</option><option value="bird">小鳥</option></select></div><div><label>&nbsp;</label><button class="primary" data-fn="netCreate">部屋を作る</button></div></div>
       <div class="row"><div><label>部屋コードで参加する</label><input id="netCode" maxlength="4" placeholder="ABCD"></div><div><label>&nbsp;</label><button data-fn="netJoin">参加する</button></div></div>
       <div id="netMsg" class="netmsg"></div>
